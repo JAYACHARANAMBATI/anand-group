@@ -1,0 +1,35 @@
+# Query: dance
+# ContextLines: 1
+
+8 results - 3 files
+
+src/app/page.tsx:
+   4  import EventsTicker from "@/components/sections/events-ticker";
+   5: import AnandgroupRevolution from "@/components/sections/Anand-group";
+   6  import FinalCta from "@/components/sections/final-cta";
+
+  15        <EventsTicker />
+  16:       <Anandgroup />
+  17        <FinalCta />
+
+src/components/sections/dance-revolution.tsx:
+  28  
+  29: export default function Anandgroup() {
+  30    const textBaseStyle = "font-display font-bold text-[140px] leading-[140px] tracking-[-0.02em] whitespace-nowrap uppercase px-6";
+
+src/components/sections/instructors.tsx:
+   5        title: "Creative Director",
+   6:       image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/302f2eb8-c880-421b-a1bb-6288ea042554-dancer-template-framer-website/assets/images/7solzDoK4cm2P0cL53lmw4PXhp8-4.jpg"
+   7      },
+
+  10        title: "Production Manager",
+  11:       image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/302f2eb8-c880-421b-a1bb-6288ea042554-dancer-template-framer-website/assets/images/n14fTiUgtbphYwzUztX9JgBgDl8-5.jpg"
+  12      },
+
+  15        title: "Marketing Lead",
+  16:       image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/302f2eb8-c880-421b-a1bb-6288ea042554-dancer-template-framer-website/assets/images/8uL94Zlmkm402wENZJND3AHuBuQ-6.jpg"
+  17      },
+
+  20        title: "Content Specialist",
+  21:       image: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/302f2eb8-c880-421b-a1bb-6288ea042554-dancer-template-framer-website/assets/images/6jWwOffgRGHXTBcglQdyb5aW1rQ-7.jpg"
+  22      }

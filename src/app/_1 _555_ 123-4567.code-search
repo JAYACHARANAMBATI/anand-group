@@ -1,0 +1,9 @@
+# Query: +1 (555) 123-456
+# ContextLines: 1
+
+1 result - 1 file
+
+src/app/plan-event/page.tsx:
+  253                        <p className="text-sm text-muted-foreground mb-1">Phone</p>
+  254:                       <p className="text-white font-medium">+91 9393273499</p>
+  255                      </div>
